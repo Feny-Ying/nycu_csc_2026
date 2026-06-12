@@ -1,0 +1,12 @@
+[project]
+name = "csc-project2-doh"
+version = "0.1.0"
+description = "Task IV: DoH Spoofing Attack"
+requires-python = ">=3.11"
+
+dependencies = [
+    "h2>=4.1.0",
+    "httpx[http2]>=0.27.0",
+    "hpack>=4.0.0",
+    "hyperframe>=6.0.1",
+]
